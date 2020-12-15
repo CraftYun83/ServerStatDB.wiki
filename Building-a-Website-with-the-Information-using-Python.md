@@ -1,4 +1,4 @@
-# Building a website with information using Python
+# Building a Website with the Information using Python
 
 -------------------------------------------------
 
