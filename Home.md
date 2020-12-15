@@ -4,9 +4,7 @@
 
 ##  **This wiki concludes the following pages:**
 
- _**- Commands**_
-
- _**- Permission**_
+ _**- Commands & Permissions**_
 
  _**- Installation**_
 
