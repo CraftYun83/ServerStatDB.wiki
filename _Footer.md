@@ -1,1 +1,1 @@
-©copyright 2020 ServerStatsDB is property of craftyun83@gmail.com
+Copyright © 2020 ServerStatsDB, Inc. All rights reserved. craftyun83@gmail.com
