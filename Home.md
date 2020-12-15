@@ -8,6 +8,4 @@
 
  _**- [Installation Process](https://github.com/CraftYun83/ServerStatDB/wiki/Installation-Process)**_
 
- _**- Using information**_
-
  _**- Building a website with information using Python**_
