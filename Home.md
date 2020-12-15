@@ -4,7 +4,7 @@
 
 ##  **This wiki concludes the following pages:**
 
- _**- Commands & Permissions**_
+ _**- [Commands & Permissions](https://github.com/CraftYun83/ServerStatDB/wiki/Commands-&-Permissions)**_
 
  _**- Installation**_
 
