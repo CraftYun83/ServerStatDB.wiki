@@ -17,3 +17,5 @@ _**[Installation Process](https://github.com/CraftYun83/ServerStatDB/wiki/Instal
 ----------------------
 
 _**[Building a Website with the Information using Python](https://github.com/CraftYun83/ServerStatDB/wiki/Building-a-website-with-information-using-Python)**_
+
+----------------------
